@@ -1,0 +1,431 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10090d">
+
+    <title>A Letter for Alenn</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- OPENING SURPRISE -->
+    <section class="opening" id="opening">
+
+        <div class="opening-content">
+
+            <p class="subtitle">A LITTLE SURPRISE FOR YOU</p>
+
+            <div class="envelope">
+    <div class="envelope-letter">♡</div>
+    <div class="envelope-body"></div>
+    <div class="envelope-flap"></div>
+</div>
+
+            <h1>For Someone <span>Special</span></h1>
+
+            <p class="description">
+                Someone made something special
+                just for you, Alenn.
+            </p>
+
+            <button onclick="openWebsite()">
+                OPEN YOUR LETTER ♡
+            </button>
+
+            <p class="signature">
+                MADE WITH LOVE BY LERYY
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- MAIN WEBSITE -->
+   <main id="mainWebsite">
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="music/lagu.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicButton" onclick="toggleMusic()">
+        ♫ PLAY MUSIC
+    </button>
+
+        <section class="hero">
+
+            <p class="subtitle">A SPECIAL DAY JUST FOR YOU</p>
+
+            <h1>
+                Happy Birthday,
+                <span> My Loli Alenn.</span>
+            </h1>
+
+            <p class="description">
+                Today is all about you.
+                Someone as special as you deserves
+                something beautiful.
+            </p>
+
+            <a href="#memories" class="scroll-button">
+                DISCOVER OUR STORY ↓
+            </a>
+
+        </section>
+
+<!-- BIRTHDAY CALENDAR -->
+<section class="calendar-section" id="calendar">
+
+    <p class="subtitle">A SPECIAL DAY</p>
+
+    <h2>December 2026 ♡</h2>
+
+    <div class="calendar-card">
+
+        <div class="calendar-month">
+            December
+        </div>
+
+        <div class="calendar-days">
+            <span>S</span>
+            <span>M</span>
+            <span>T</span>
+            <span>W</span>
+            <span>T</span>
+            <span>F</span>
+            <span>S</span>
+        </div>
+
+        <div class="calendar-dates" id="calendarDates"></div>
+
+    </div>
+
+    <p class="calendar-message">
+        Today is all about you, Alenn. ♡
+    </p>
+
+</section>
+
+<!-- MEMORIES -->
+<section class="memories" id="memories">
+
+    <p class="subtitle">OUR LITTLE MEMORIES</p>
+    <h2>Captured Moments ♡</h2>
+    <p class="section-description">
+        Every picture holds a little piece of our story.
+    </p>
+
+    <div class="photo-container">
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto1.jpg" alt="Foto Alenn 1">
+        </div>
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto2.jpg" alt="Foto Alenn 2">
+        </div>
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto3.jpg" alt="Foto Alenn 3">
+        </div>
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto4.jpg" alt="Foto Alenn 4">
+        </div>
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto5.jpeg" alt="Foto Alenn 5">
+        </div>
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto6.jpg" alt="Foto Alenn 6">
+        </div>
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto7.jpg" alt="Foto Alenn 7">
+        </div>
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto8.png" alt="Foto Alenn 8">
+        </div>
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto9.jpg" alt="Foto Alenn 9">
+        </div>
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto10.jpg" alt="Foto Alenn 10">
+        </div>
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto11.jpg" alt="Foto Alenn 11">
+        </div>
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto12.jpg" alt="Foto Alenn 12">
+        </div>
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto13.jpg" alt="Foto Alenn 13">
+        </div>
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto14.jpg" alt="Foto Alenn 14">
+        </div>
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto15.jpg" alt="Foto Alenn 15">
+        </div>
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto16.jpg" alt="Foto Alenn 16">
+        </div>
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto17.jpg" alt="Foto Alenn 17">
+        </div>
+
+        <div class="photo" onclick="openPhoto(this)">
+            <img src="images/foto18.jpg" alt="Foto Alenn 18">
+        </div>
+
+    </div>
+</section>
+
+<!-- SECRET MESSAGE -->
+<section class="secret-section" id="secret">
+
+    <p class="subtitle">A LITTLE SECRET</p>
+    <h2>Something For You ♡</h2>
+
+    <p class="secret-description">
+        There's something I've been keeping just for you.
+    </p>
+
+    <button class="secret-button" onclick="revealSecret()">
+        OPEN YOUR SECRET ♡
+    </button>
+
+    <div class="secret-message" id="secretMessage">
+        <div class="secret-heart">♡</div>
+
+        <h3>For My Dearest Alenn</h3>
+
+        <p>
+            If I could choose someone to meet all over again,
+            I would still choose you.
+            <br><br>
+            Thank you for being a part of my little world.
+            You are someone truly special to me.
+            <br><br>
+            No matter how far apart we are,
+            I hope you always feel how much you mean to me.
+            <br><br>
+            With all my love,
+            <br>
+            Lery ♡
+        </p>
+    </div>
+
+</section>
+
+
+        <!-- OUR TIMELINE -->
+<section class="timeline-section" id="timeline">
+
+    <p class="subtitle">A JOURNEY TO REMEMBER</p>
+
+    <h2>Our Little Timeline</h2>
+
+    <p class="description">
+        Every memory has a story, and every story has you.
+    </p>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <div class="timeline-dot">♡</div>
+            <div class="timeline-card">
+                <span>THE BEGINNING</span>
+                <h3>Where It All Began</h3>
+                <p>
+                    Every beautiful story has a beginning.
+                    And this is one of my favorites.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-dot">♡</div>
+            <div class="timeline-card">
+                <span>SPECIAL MOMENTS</span>
+                <h3>Little Things, Big Memories</h3>
+                <p>
+                    Simple moments that became
+                    unforgettable memories.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-dot">♡</div>
+            <div class="timeline-card">
+                <span>YOUR SPECIAL DAY</span>
+                <h3>Happy Birthday, Alenn</h3>
+                <p>
+                    Today, I just want you to know
+                    how special you are.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+       <!-- LOVE LETTER -->
+<section class="letter-section" id="letter">
+    <p class="subtitle">A LETTER FOR YOU</p>
+    <h2>To My Dearest Alen</h2>
+
+    <div class="letter-card">
+        <div class="letter-icon">♡</div>
+
+        <p class="letter-greeting">Dear Alenn,</p>
+
+        <p id="letterText"></p>
+
+    </div>
+</section>
+
+
+       <!-- BIRTHDAY -->
+<section class="birthday-section" id="birthday">
+
+    <p class="subtitle">MAKE A WISH</p>
+
+    <h2>A Little Birthday Surprise</h2>
+
+    <p class="description">
+        Close your eyes, make a wish,
+        and let your dreams come true.
+    </p>
+
+    <div class="birthday-cake">
+
+        <div class="candle" onclick="blowCandle()">
+            <div class="flame" id="flame"></div>
+            <div class="smoke" id="smoke"></div>
+        </div>
+
+        <div class="cake-top"></div>
+        <div class="cake-middle"></div>
+        <div class="cake-bottom"></div>
+
+    </div>
+
+    <button class="wish-button" onclick="blowCandle()">
+        MAKE A WISH ♡
+    </button>
+
+    <p id="wishMessage">
+        A wish just for you, Alenn.
+    </p>
+
+</section>
+
+<!-- VIRTUAL HUG -->
+<section class="hug-section" id="virtualHug">
+
+    <p class="subtitle">A WARM HUG FOR YOU</p>
+    <h2>Sending You a Hug ♡</h2>
+
+    <p class="hug-description">
+        Even though I can't hug you right now,
+        I hope this little surprise makes you feel loved.
+    </p>
+
+    <div class="hug-animation" id="hugAnimation">
+        🫂
+    </div>
+
+    <button class="hug-button" onclick="sendHug()">
+        SEND ME A HUG ♡
+    </button>
+
+    <p class="hug-message" id="hugMessage">
+        A little hug, just for you.
+    </p>
+
+</section>
+
+<!-- SPECIAL BIRTHDAY GREETING -->
+<section class="video-section" id="specialGreeting">
+
+    <p class="subtitle">A SPECIAL GREETING</p>
+
+    <h2>One More Surprise ♡</h2>
+
+    <p class="video-description">
+        And here's a special birthday message just for you, Alenn.
+    </p>
+
+    <div class="video-frame">
+        <video controls playsinline preload="metadata">
+            <source src="video/ucapan.mp4" type="video/mp4">
+            Your browser does not support this video.
+        </video>
+    </div>
+
+    <p class="video-caption">
+        A little surprise, made even more special for you. ♡
+    </p>
+
+</section>
+
+        <!-- FINAL MESSAGE -->
+        <section class="ending">
+
+            <p class="subtitle">ONE LAST THING</p>
+
+            <h2>Happy Birthday,</h2>
+
+            <h1>My Dearest Alenn.</h1>
+
+            <p>
+                I'm glad the world has you.
+            </p>
+
+            <div class="signature">
+                With love, Lery ♡
+            </div>
+
+        </section>
+
+        <div class="last-memory-access">
+
+    <p>And one last thing...</p>
+
+    <a href="kenangan.html" class="memory-button">
+        ONE LAST MEMORY ♡
+    </a>
+
+</div>
+
+    </main>
+
+<!-- PHOTO POPUP -->
+<div id="photoModal" class="photo-modal" onclick="closePhoto()">
+    <span class="close-modal">&times;</span>
+    <img id="modalImage" src="" alt="Memory">
+    <p id="modalCaption"></p>
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

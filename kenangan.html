@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Memories ♡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LAYAR PEMBUKA -->
+    <section id="introScreen" class="cinematic-screen">
+        <div class="cinematic-content">
+            <p class="cinematic-kicker">ONE LAST MEMORY</p>
+
+            <h1>Before You Watch…</h1>
+
+            <p class="cinematic-text">
+                ada satu hal terakhir yang ingin aku tunjukin ke kamu.
+                mungkin cuma potongan-potongan kecil dari waktu yang pernah kita lewati,
+                tapi setiap detiknya punya cerita yang berarti banget buat aku.
+            </p>
+
+            <button id="playButton">
+                PLAY OUR MEMORIES ♡
+            </button>
+        </div>
+    </section>
+
+    <!-- LAYAR VIDEO -->
+    <section id="videoScreen" class="video-screen" style="display: none;">
+        <video id="memoryVideo" controls playsinline>
+            <source src="video/kenangan.mp4" type="video/mp4">
+            Browser lu tidak mendukung pemutaran video.
+        </video>
+    </section>
+
+    <!-- LAYAR PENUTUP -->
+    <section id="outroScreen" class="cinematic-screen" style="display: none;">
+        <div class="cinematic-content">
+            <p class="cinematic-kicker">A MESSAGE FROM THE HEART</p>
+
+            <h1>Thank You for Everything ♡</h1>
+
+            <p id="finalLetter" class="cinematic-text"></p>
+
+            <p class="signature">— Lery ♡</p>
+
+<p class="final-quote">
+    SOME MEMORIES ARE TOO PRECIOUS TO FORGET.
+    AND YOU'RE ONE OF THEM. ♡
+</p>
+
+<p id="lastMessage" class="last-message">
+    This website was made with love, just for you. ♡
+</p>
+
+<audio id="endingMusic" src="music/ending.mp3" preload="auto"></audio>
+        </div>
+    </section>
+
+    <script src="kenangan.js"></script>
+</body>
+</html>
